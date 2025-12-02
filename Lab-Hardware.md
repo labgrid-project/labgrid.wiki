@@ -2,7 +2,7 @@ This page collects some useful lab hardware which has been successfully tested b
 
 ## PDUs
 
-Pengutronix uses GUDE 8080 and [87-1210-18](https://gude-systems.com/en/products/expert-power-control-87-1210/) in the rack-based labs.
+Pengutronix uses GUDE 8080 and [87-1210-18](https://gude-systems.com/en/products/expert-power-control-87-1210/) in the rack-based labs. For smaller labs, [plugs supported by Tasmota](https://templates.blakadder.com/plug.html) are an alterternative.
 
 ## USB UART / Serial Adapters
 
@@ -24,4 +24,8 @@ Pengutronix uses [LXA IOBus 4DO-3DI-3AI](https://linux-automation.com/en/product
 
 ## Webcam
 
-Pengutronix uses Logitech HD Pro Webcam C920 and a few other [USB UVC](https://en.wikipedia.org/wiki/USB_video_device_class) compatible webcams.
+Pengutronix uses Logitech HD Pro Webcam C920 and a few other [USB UVC](https://en.wikipedia.org/wiki/USB_video_device_class) compatible webcams. Magnetic camera mounts are useful to position them in the lab racks.
+
+## Test Controller
+
+Pengutronix uses the [LXA TAC](https://linux-automation.com/en/products/lxa-tac.html) when an integrated controller is needed.
