@@ -1,0 +1,27 @@
+This page collects some useful lab hardware which has been successfully tested by labgrid users.
+
+## PDUs
+
+Pengutronix uses GUDE 8080 and [87-1210-18](https://gude-systems.com/en/products/expert-power-control-87-1210/) in the rack-based labs.
+
+## USB UART / Serial Adapters
+
+Pengutronix uses simple adapters based on the Silicon Labs CP210x ICs.
+
+## USB Hubs
+
+Any [hub supported by uhubctl](https://github.com/mvp/uhubctl?tab=readme-ov-file#compatible-usb-hubs) should work.
+
+Pengutronix successfully tested the [D-Link DUB-H4 4-Port USB 2.0 Hub](https://www.dlink.com/en/products/dub-h4-4-port-usb-2-hub).
+
+## SD Card Mux / Switcher
+
+Linux Automation USB-SD-Mux [Classic](https://linux-automation.com/de/products/usb-sd-mux.html) and [FAST](https://linux-automation.com/en/products/usb-sd-mux-fast.html) are supported.
+
+## Remote GPIO Control
+
+Pengutronix uses [LXA IOBus 4DO-3DI-3AI](https://linux-automation.com/en/products/lxa-iobus.html) boards, connected via simple CAN-USB-interfaces or the LXA TAC.
+
+## Webcam
+
+Pengutronix uses Logitech HD Pro Webcam C920 and a few other [USB UVC](https://en.wikipedia.org/wiki/USB_video_device_class) compatible webcams.
