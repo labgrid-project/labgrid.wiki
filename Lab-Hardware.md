@@ -8,6 +8,8 @@ Pengutronix uses GUDE 8080 and [87-1210-18](https://gude-systems.com/en/products
 
 Pengutronix uses simple adapters based on the Silicon Labs CP210x ICs.
 
+The Raspberry Pi [Debug Probe](https://www.raspberrypi.com/documentation/microcontrollers/debug-probe.html) is an alternative which also features Arm SWD, and has an indicator light for when data is being transceived.
+
 ## USB Hubs
 
 Any [hub supported by uhubctl](https://github.com/mvp/uhubctl?tab=readme-ov-file#compatible-usb-hubs) should work.
