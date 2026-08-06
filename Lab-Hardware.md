@@ -4,6 +4,8 @@ This page collects some useful lab hardware which has been successfully tested b
 
 Pengutronix uses GUDE 8080 and [87-1210-18](https://gude-systems.com/en/products/expert-power-control-87-1210/) in the rack-based labs. For smaller labs, [plugs supported by Tasmota](https://templates.blakadder.com/plug.html) are an alterternative.
 
+Analog Devices uses tinycontrol tcPDU.
+
 ## USB UART / Serial Adapters
 
 Pengutronix uses simple adapters based on the Silicon Labs CP210x ICs.
