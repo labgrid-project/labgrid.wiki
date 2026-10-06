@@ -1,0 +1,1 @@
+Notes for 2026/10: https://pad.stratum0.org/p/labgrid-cc-2610
