@@ -26,6 +26,12 @@ Linux Automation USB-SD-Mux [Classic](https://linux-automation.com/de/products/u
 
 Pengutronix uses [LXA IOBus 4DO-3DI-3AI](https://linux-automation.com/en/products/lxa-iobus.html) boards, connected via simple CAN-USB-interfaces or the LXA TAC.
 
+Analog Devices uses the following USB GPIO adapters.
+
+- [FT232H](https://ftdichip.com/products/ft232hq/) modules like the [UM232H](https://ftdichip.com/products/um232h/)
+- FT-X series modules like the [UMFT234XF](https://ftdichip.com/products/umft234xf/)
+- [MCP2221A](https://www.microchip.com/en-us/product/mcp2221a) modules
+
 ## Webcam
 
 Pengutronix uses Logitech HD Pro Webcam C920 and a few other [USB UVC](https://en.wikipedia.org/wiki/USB_video_device_class) compatible webcams. Magnetic camera mounts are useful to position them in the lab racks.
