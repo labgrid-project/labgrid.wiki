@@ -73,6 +73,12 @@ Please add your own talks, ideally with links to the abstract, slides and record
   (Pengutronix) – Live Embedded Event 2020
   ([video](https://youtu.be/RLFiJI-iSNE))
 
+## 2017
+
+- **Continuous Integration für eingebettete Systeme** - Rouven Czerwinski
+  (Pengutronix) - CLT 2017
+  ([video (german)](https://test.chemnitzer.linux-tage.de/2017/de/programm/beitrag/316/)
+
 ## Tutorials, demos and podcasts
 
 - [Labgrid Tutorial Playlist](https://www.youtube.com/playlist?list=PLPy6BX4pJosCEq7CIU06bt2WM7lFAy1CF)
